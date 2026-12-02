@@ -68,9 +68,9 @@
       "integrity": "sha384-y1AshWepaZCvshK9ubE8Y6n6ms7jALdoHrQNKOWZtqwnwP8Fh1v57d5/DcfD9Yc8"
     },
     "breaking-news.html": {
-      "bytes": 498,
-      "sha256": "dfc8168576231749bdf17f696d3c507f9be9e954b5daf718b4b354566694de03",
-      "integrity": "sha384-uqNxZzmTaoxwHY9rvWLsYFBdIJD71GFRnxaT/7p9VupcXoVIrHagdTe+dXfjtmtp"
+      "bytes": 328,
+      "sha256": "8e0f89490d135d9a66f8c6cf1842e0b900d6aa9739b666d482ef27f8d1baa291",
+      "integrity": "sha384-4o/8ZW6cr6GalbLzXEwO6xyCTSYzXYwXeCcMs9qEVsCABooeCVOUIVlgNEN6k9u9"
     },
     "docs/examples/README.md": {
       "bytes": 1060,
